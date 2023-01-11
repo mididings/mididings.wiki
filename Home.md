@@ -36,4 +36,4 @@ Please feel free to add links to the lists below.
 
 ## Google groups
 
-* [https://groups.google.com/g/mididings](Mailing List)
+* [Mailing List](https://groups.google.com/g/mididings)
