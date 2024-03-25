@@ -4,9 +4,9 @@ Please feel free to add links to the lists below.
 
 * [Documentation](https://mididings.github.io/mididings/)
 
-## Build procedures
+## Installation procedure on Linux Mint 21
 ### Useful for new users or users who want to upgrade their obsolete version
-* [A 5 steps procedure to build **mididings** with the latest libs](https://github.com/stefets/live-config/wiki)
+* https://github.com/stefets/live-config/wiki/Installation-for-Linux-Mint-21.1
   * Feel free to contact the maintainer (stefets) for any improvements to its procedure
 
 ## Scripts and snippets
