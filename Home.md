@@ -4,6 +4,9 @@ Please feel free to add links to the lists below.
 
 * [Documentation](https://mididings.github.io/mididings/)
 
+## 🆕 Web Application (Backend / Frontend) 
+* [stagedings](https://github.com/stefets/stagedings) 
+  * stagedings is a Web Application (frontend+backend) that allow navigation in scenes and subscenes in mididings powered by FastAPI.
 
 ## Scripts and snippets
 
@@ -26,10 +29,6 @@ Please feel free to add links to the lists below.
 * https://github.com/stefets/live-config 
   * A mididings script builder with extensions for mpg123, Philips Hue, Spotify, Requests, VLC Player.
 
-## Web Application (Backend / Frontend)
-
-* [stagedings](https://github.com/stefets/stagedings) 
-  * stagedings is a Web Application (frontend+backend) that allow navigation in scenes and subscenes in mididings powered by FastAPI.
 
 ## Videos
 
