@@ -1,4 +1,4 @@
-Welcome to the mididings wiki!
+# Welcome to the mididings Wiki!
 
 Please feel free to add links to the lists below.
 
