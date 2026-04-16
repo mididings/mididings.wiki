@@ -26,8 +26,8 @@ Please feel free to add links to the lists below.
 * https://github.com/orlammd/Sebkha-Chott_Setup
 * https://github.com/orlammd/PlagiatSetup
 * https://github.com/noedigcode/mididings
-* https://github.com/stefets/live-config 
-  * A mididings script builder with extensions for mpg123, Philips Hue, Spotify, Requests, VLC Player.
+* https://github.com/stefets/mdg
+  * A mididings script generator with extensions for mpg123, Philips Hue, Spotify, Requests, VLC Player.
 
 
 ## Videos
