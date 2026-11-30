@@ -22,7 +22,7 @@ The API remains fully compatible and existing patches and scripts written for th
 ---
 
 # Please feel free to add links to the lists below
-
+* [Installation](https://github.com/mididings/mididings/wiki/Installing-mididings-(Community-Version))
 * [Documentation](https://mididings.github.io/mididings/)
 
 ## 🆕 Web Application (Backend / Frontend) 
